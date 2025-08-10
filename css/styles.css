@@ -47,7 +47,7 @@
 .navbar-brand span {
     font-weight: 700;
     font-size: 1.5em;
-    margin-left: 0.5em;
+    margin-left: .5em;
 }
 
 #navbar-items .navbar-nav {
@@ -80,7 +80,7 @@
 }
 
 #slider .btn {
-    padding: 0.3 0.8em;
+    padding: .3 .8em;
     font-size: 1em;
     margin-top: 1em;
 }
@@ -93,7 +93,7 @@
 
 .carousel-indicators [data-bs-target] {
     background-color: #222;
-    opacity: 0.8;
+    opacity: .8;
 }
 
 .carousel-indicators .active {
@@ -111,7 +111,7 @@
 }
 
     #slider .btn {
-        padding: 0.6 1.6em;
+        padding: .6 1.6em;
         font-size: 1.2em;
     }
 
@@ -121,4 +121,32 @@
 }
 
 /* Mini Banners */
+#mini-banners {
+    margin-bottom: 7em;
+}
+
+#mini-banners .card {
+    padding: 2em .3em;
+    border-radius: 0;
+    margin-bottom: 1em;
+}
+
+#mini-banners i {
+    font-size: 4em;
+}
+
+#mini-banners .card-title {
+    margin-bottom: 1.5em;
+}
+
+#mini-banners .btn {
+    margin-top: 1.5em;
+    padding: .6em 1.2em;
+}
+
+@media(min-width: 760px) {
+    #mini-banners {
+        margin-top: -6em;
+    }
+}
 
